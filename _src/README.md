@@ -32,6 +32,7 @@ The build exits with an error if an internal link is broken, or if anything priv
 - Never publish or commit the owner's personal email address, real name, employer, prices paid, or order and pledge links. The only public email is Nizzel@notechdad.com.
 - Commit as No_Tech-Dad: `git -c user.name="No_Tech-Dad" -c user.email="Nizzel@notechdad.com" commit ...`
 - Results, inventory, video pages and opinions come only from the owner. Never add or change them on your own.
+- One exception: when a new video's own YouTube description publishes its test numbers and conditions, the refresh adds a result plate from them (step 2 of the refresh). Copy every figure exactly, derive only simple figures such as each game's lead, and leave out prices paid, codes and affiliate links. If the numbers are only spoken in the video or in its captions, wait for the owner. Never change an existing result.
 - Asset numbers come from the owner's inventory workbook. A device without one uses `None` in `build.py`, and the bench shows a dash; never make one up.
 - Never invent a version, date, number or quote. If something can't be confirmed on its source, leave it out.
 - Write plain, active sentences. Summarize news in your own words with the source linked, and label reports and rumors.
@@ -88,6 +89,7 @@ The terms on the page (`web/pages/pbz_terms.html`) match LICENSE.txt in the zip;
    - Add each new long-form video to `data/videos.json`, refresh every view count, and set `"checked"` to today.
    - For each new video, add a `BLURBS` entry in `build.py`. Write one or two sentences from that video's own YouTube description, in the owner's words and lightly trimmed. Skip edit notes, links and hashtags.
    - The home page's newest video and the latest-videos row update themselves from the data.
+   - If a new video's description publishes its test numbers and conditions, add a result plate: a file in `web/results/` and a `RESULTS` entry in `build.py`, in the format of the existing plates (see `atlas8-vs-onexplayer3`). Otherwise, say in the report that the result waits on the owner's numbers.
 3. **Prices: publish directly.**
    - Follow "Where the numbers come from" above for every series in `data/prices.json`, reading each value on its source page.
    - Set `"checked"` to today. The news page and the home tiles update themselves from the data.
