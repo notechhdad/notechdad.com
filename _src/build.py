@@ -458,6 +458,14 @@ RESULTS = [
               '<li><span>Gameplay passed, save/load unchecked</span><span class="res res-warn"><span aria-hidden="true">?</span> 1</span></li>'
               '<li><span>Unresolved: repeated freezes</span><span class="res res-bad"><span aria-hidden="true">✕</span> 2</span></li>'
               '</ul>')},
+    {"slug": "atlas8-vs-onexplayer3", "type": "Handhelds", "video": "Zjlhdm9FALY", "tag": ("t-ok", "Verified"),
+     "title": "Acer Predator Atlas 8 vs OneXPlayer 3",
+     "finding": "At about 35 W the OneXPlayer 3's Arc G3 Extreme leads the Atlas 8's Arc G3 by 29.2% on average across six games. At 15 W the lead shrinks to 7.3%, and four of the six games are within about 5%.",
+     "meta": "Nov 2026 · Six games, 1920x1200 Medium, XeSS Balanced, watts matched, three runs",
+     "mini": ('<ul class="bars">'
+              '<li><div class="bar-top"><span>About 35 W<small>average of each game’s lead</small></span><b>+29.2%</b></div><div class="track" aria-hidden="true"><span class="fill" style="width:73%"></span></div></li>'
+              '<li><div class="bar-top"><span>15 W<small>average of each game’s lead</small></span><b>+7.3%</b></div><div class="track" aria-hidden="true"><span class="fill" style="width:18.3%"></span></div></li>'
+              '</ul><p class="cap">OneXPlayer 3 lead over the Atlas 8. Bars run from 0 to 40%.</p>')},
     {"slug": "pbz-rig-vs-handhelds", "type": "Handhelds", "video": "dZ3BSUOGnJs", "tag": ("t-ok", "Verified"),
      "title": "Phantom Blade Zero: three handhelds vs my RTX 5090 rig",
      "finding": "At the same settings the handhelds reach 34 to 55% of my RTX 5090 rig. With 2x frame generation, the X2 Mini Pro and AYANEO Next 2 put more frames on screen than the rig does at Ultra with ray tracing.",
