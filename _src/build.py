@@ -33,7 +33,7 @@ def show(iso):
 
 # ISO dates. Change one when that part of the site is re-checked; the site shows them as "14 Oct 2026".
 DATES = {
-    "updated": "2026-11-30",     # footer stamp, results page, sitemap
+    "updated": "2026-12-03",     # footer stamp, results page, sitemap
     "inventory": "2026-11-16",   # bench page
     "links": "2026-11-30",       # useful links and the latest drivers
     "news": "2026-11-30",        # news page and the home page's news column
