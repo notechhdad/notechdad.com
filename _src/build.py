@@ -35,7 +35,7 @@ def show(iso):
 DATES = {
     "updated": "2026-12-03",     # footer stamp, results page, sitemap
     "inventory": "2026-11-16",   # bench page
-    "links": "2026-11-30",       # useful links and the latest drivers
+    "links": "2026-12-03",       # useful links and the latest drivers
     "news": "2026-11-30",        # news page and the home page's news column
 }
 UPDATED, SITEMAP_DATE = show(DATES["updated"]), DATES["updated"]
@@ -196,12 +196,13 @@ DRIVERS = [
      "Warcraft: Forever. On a handheld, check your maker's page first.",
      [("Release notes (PDF)", "https://downloadmirror.intel.com/932449/ReleaseNotes_101.9175_WHQL.pdf"),
       ("Download page", "https://www.intel.com/content/www/us/en/download/785597/intel-arc-graphics-windows.html")]),
-    ("NVIDIA · GeForce", "Game Ready driver", "621.40", "WHQL", "23 Nov 2026",
-     "Game Ready for Warhammer 40,000: Dawn of War IV, which launches on 3 Dec. It adds DLSS 5 in Where Winds Meet, "
-     "and NVIDIA says DLSS 4.5 Dynamic Multi Frame Generation is coming to Assetto Corsa Rally. "
+    ("NVIDIA · GeForce", "Game Ready driver", "621.47", "WHQL", "1 Dec 2026",
+     "Game Ready for Path of Exile 2, whose full release on 11 Dec brings DLSS Super Resolution and Reflex. It also "
+     "supports DLSS 4.5 and ray tracing in Rayman Legends Retold, out on PC on 3 Dec, and DLSS Multi Frame Generation "
+     "in Assetto Corsa EVO's 0.10 update on 9 Dec. "
      "For the most stable setup, my pick is Game Ready 617.42 (WHQL, 6 Oct 2026).",
-     [("Announcement", "https://www.nvidia.com/en-us/geforce/news/warhammer-40000-dawn-of-war-4-geforce-rtx-spark-game-ready-driver/"),
-      ("Release notes (PDF)", "https://us.download.nvidia.com/Windows/621.40/621.40-geforce-win11-x64-release-notes.pdf"),
+     [("Announcement", "https://www.nvidia.com/en-us/geforce/news/path-of-exile-2-geforce-rtx-spark-game-ready-driver/"),
+      ("Release notes (PDF)", "https://us.download.nvidia.com/Windows/621.47/621.47-geforce-win11-x64-release-notes.pdf"),
       ("617.42 announcement", "https://www.nvidia.com/en-us/geforce/news/call-of-duty-modern-warfare-4-star-wars-galactic-racer-game-ready-driver/"),
       ("Download page", "https://www.nvidia.com/en-us/geforce/drivers/")]),
 ]
