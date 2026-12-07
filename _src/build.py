@@ -35,7 +35,7 @@ def show(iso):
 DATES = {
     "updated": "2026-12-07",     # footer stamp, results page, sitemap
     "inventory": "2026-11-16",   # bench page
-    "links": "2026-12-03",       # useful links and the latest drivers
+    "links": "2026-12-07",       # useful links and the latest drivers
     "news": "2026-12-03",        # news page and the home page's news column
 }
 UPDATED, SITEMAP_DATE = show(DATES["updated"]), DATES["updated"]
@@ -555,18 +555,32 @@ NAV = [("videos", "Videos", "videos.html"), ("results", "Results", "results.html
 # "ends" has passed, and a small script hides it for visitors from the day after "ends" even without a rebuild.
 # Every value comes from the owner (code, amount and sale link as confirmed by the brand).
 PROMO = {
-    "ends": "2026-11-30",                                              # last day the code works (ISO)
-    "tag": "Black Friday",
+    "ends": "2026-12-31",                                              # last day the code works (ISO)
+    "tag": "Holiday",
     "brand": "OneXPlayer",
     "code": "Nizzel",
-    "offer": "an extra $29 off on top of Black Friday prices, on any OneXPlayer device",
+    "offer": "an extra $29 off any OneXPlayer device",
     "url": "https://onexplayerstore.com/?ref=NIZZEL",                  # the owner's affiliate link
     "cta": "Shop the sale",
     "note": "Affiliate link and code: I earn a commission if you buy through them, at no extra cost to you.",
     "event": "click-onexplayer-nizzel",                                # GoatCounter event counted per click
 }
+def promo_active():
+    return bool(PROMO) and datetime.now().strftime("%Y-%m-%d") <= PROMO["ends"]
+
+def promo_line(link=True):
+    """One line about the code under the newest video; the promo bar's script removes it after "ends"."""
+    if not promo_active():
+        return ""
+    text = (f'{e(PROMO["brand"])}: code <strong class="promo-code">{e(PROMO["code"])}</strong> takes '
+            f'{e(PROMO["offer"])}, until {show(PROMO["ends"])}.')
+    if link:
+        text += (f' <a href="{e(PROMO["url"])}" target="_blank" rel="noopener sponsored" data-promo>{e(PROMO["cta"])}</a>'
+                 f' <span class="promo-note">{e(PROMO["note"])}</span>')
+    return text
+
 def promo_bar():
-    if not PROMO or datetime.now().strftime("%Y-%m-%d") > PROMO["ends"]:
+    if not promo_active():
         return ""
     y, m, d = (int(x) for x in PROMO["ends"].split("-"))
     return (f'<aside class="promo" id="promo" aria-label="{e(PROMO["tag"])} offer">\n  <div class="wrap">\n'
@@ -575,7 +589,7 @@ def promo_bar():
             f'<a href="{e(PROMO["url"])}" target="_blank" rel="noopener sponsored" data-promo>{e(PROMO["cta"])}</a> '
             f'<span class="promo-note">{e(PROMO["note"])}</span></p>\n  </div>\n</aside>\n'
             f'<script>(function(){{var p=document.getElementById("promo");if(!p)return;'
-            f'if(new Date()>=new Date({y},{m - 1},{d + 1})){{p.remove();return}}'
+            f'if(new Date()>=new Date({y},{m - 1},{d + 1})){{p.remove();document.querySelectorAll(".promo-line").forEach(function(x){{x.remove()}});return}}'
             f'p.addEventListener("click",function(ev){{var a=ev.target.closest&&ev.target.closest("a[data-promo]");'
             f'if(a&&window.goatcounter&&window.goatcounter.count)'
             f'window.goatcounter.count({{path:"{PROMO["event"]}",title:"{e(PROMO["brand"])} code {e(PROMO["code"])}",event:true}})}})}})();</script>')
@@ -701,6 +715,8 @@ def video_card(v, with_blurb=False):
     go = "Video page and results →" if vp else "Watch on YouTube ↗"
     b = BLURBS.get(v["id"], "")
     blurb = f'<span class="vc-blurb">{e(b)}</span>' if (with_blurb and b) else ""
+    if VIDEOS and v["id"] == VIDEOS[0]["id"] and promo_line(link=False):
+        blurb += f'<span class="vc-promo promo-line">{promo_line(link=False)}</span>'
     return (f'        <li class="vc"><a href="{href}"{ext}>{vthumb(v)}'
             f'<span class="vc-title">{e(v["title"])}</span>'
             f'<span class="vc-meta"><time datetime="{v["date"]:%Y-%m-%d}">{day(v["date"])}</time> · {fmt_dur(v["dur"])}</span>'
@@ -746,7 +762,7 @@ def feature(v):
           <a class="feature-media" href="{yt(v['id'])}" target="_blank" rel="noopener" aria-label="Watch {e(v['title'])} on YouTube">{vthumb(v, big=True, newest=True)}</a>
           <p class="feat-kicker">Newest video · <time datetime="{v['date']:%Y-%m-%d}">{day(v['date'])}</time></p>
           <h2 class="feat-title" id="feat-title">{e(v['title'])}</h2>
-          <p class="feat-blurb">{e(BLURBS.get(v['id'], ''))}</p>
+          <p class="feat-blurb">{e(BLURBS.get(v['id'], ''))}</p>{f'{chr(10)}          <p class="promo-line">{promo_line()}</p>' if promo_line() else ''}
           <div class="cta"><a class="btn btn-red" href="{yt(v['id'])}" target="_blank" rel="noopener">Watch on YouTube ↗</a>{second}</div>
         </article>"""
 

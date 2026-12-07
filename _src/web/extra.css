@@ -428,3 +428,7 @@ h2.pt-h{font-size:clamp(34px,4.6vw,52px)}
 .promo a:hover{color:var(--red-ink)}
 .promo a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 .promo-note{color:var(--fg-2);font-size:12.5px;margin-left:4px}
+.promo-line{font-size:14px;line-height:1.45;background:var(--gold-wash);border:1px solid var(--line);border-radius:4px;padding:6px 10px;margin-top:10px}
+.promo-line a{color:var(--fg);font-weight:600;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.promo-line .promo-note{display:block;color:var(--fg-2);font-size:12.5px;margin-top:2px}
+.vc-promo{display:block;font-size:13px;padding:4px 8px;margin:6px 0 2px}
