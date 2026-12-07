@@ -33,7 +33,7 @@ def show(iso):
 
 # ISO dates. Change one when that part of the site is re-checked; the site shows them as "14 Oct 2026".
 DATES = {
-    "updated": "2026-12-03",     # footer stamp, results page, sitemap
+    "updated": "2026-12-07",     # footer stamp, results page, sitemap
     "inventory": "2026-11-16",   # bench page
     "links": "2026-12-03",       # useful links and the latest drivers
     "news": "2026-12-03",        # news page and the home page's news column
@@ -337,6 +337,7 @@ EXPORT_DATE = show(VDATA["checked"])
 
 # One line per long-form video, in Nizzel's words from that video's YouTube description (lightly trimmed).
 BLURBS = {
+    "vUegjZQ2Pr0": "Three OneXPlayer handhelds fight for the crown in WoW Forever: OneXFly Apex, OneXPlayer X2 Mini Pro and OneXPlayer 3. Plugged in, the 80 W pair are level; turn everything down to 15 W on battery and the order flips.",
     "Zjlhdm9FALY": "Acer Predator Atlas 8 (Intel Arc G3) vs OneXPlayer 3 (Intel Arc G3 Extreme): six games, same settings, watts matched game by game. The Arc G3 Extreme leads by 29.2% on average at the high tier, about 35 W; at 15 W the lead is 7.3%, and four of the six games are within about 5%.",
     "MbDr01CSBNk": "GPD Win 5 vs OneXPlayer X2 Mini Pro: the same chip in both, the Ryzen AI Max+ 388 with the Radeon 8060S, at the same watts. Seven games, on battery and plugged in. Which one takes the Strix Halo crown?",
     "WpoSEGwW6eQ": "Two free community mods that change how OneXConsole looks and works on OneXPlayer handhelds: Graphite Ultra, shown on the OneXFly Apex Air, and OneX Extender, shown on the OneXPlayer 3 with five add-ons.",
@@ -459,6 +460,15 @@ RESULTS = [
               '<li><span>Gameplay passed, save/load unchecked</span><span class="res res-warn"><span aria-hidden="true">?</span> 1</span></li>'
               '<li><span>Unresolved: repeated freezes</span><span class="res res-bad"><span aria-hidden="true">✕</span> 2</span></li>'
               '</ul>')},
+    {"slug": "wow-forever-three-handhelds", "type": "Handhelds", "video": "vUegjZQ2Pr0", "tag": ("t-ok", "Verified"),
+     "title": "WoW Forever: OneXFly Apex vs X2 Mini Pro vs OneXPlayer 3",
+     "finding": "Plugged in, the OneXFly Apex and X2 Mini Pro are level at 69 fps at 80 W, and the OneXPlayer 3 makes 48 fps at 40 W. At 15 W on battery the order flips: 28 fps on the OneXPlayer 3, 21 on the X2 Mini Pro and 18 on the Apex.",
+     "meta": "Dec 2026 · Northshire Valley route, Quality 10, 1920x1080, three one-minute laps",
+     "mini": ('<ul class="bars">'
+              '<li><div class="bar-top"><span>OneXPlayer 3<small>15 W, on battery</small></span><b>28</b></div><div class="track" aria-hidden="true"><span class="fill" style="width:93.3%"></span></div></li>'
+              '<li><div class="bar-top"><span>X2 Mini Pro<small>15 W, on battery</small></span><b>21</b></div><div class="track" aria-hidden="true"><span class="fill" style="width:70%"></span></div></li>'
+              '<li><div class="bar-top"><span>OneXFly Apex<small>15 W, on battery</small></span><b>18</b></div><div class="track" aria-hidden="true"><span class="fill" style="width:60%"></span></div></li>'
+              '</ul><p class="cap">Average fps at 15 W on battery. Bars run from 0 to 30 fps.</p>')},
     {"slug": "atlas8-vs-onexplayer3", "type": "Handhelds", "video": "Zjlhdm9FALY", "tag": ("t-ok", "Verified"),
      "title": "Acer Predator Atlas 8 vs OneXPlayer 3",
      "finding": "At about 35 W the OneXPlayer 3's Arc G3 Extreme leads the Atlas 8's Arc G3 by 29.2% on average across six games. At 15 W the lead shrinks to 7.3%, and four of the six games are within about 5%.",
