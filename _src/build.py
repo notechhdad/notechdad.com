@@ -33,9 +33,9 @@ def show(iso):
 
 # ISO dates. Change one when that part of the site is re-checked; the site shows them as "14 Oct 2026".
 DATES = {
-    "updated": "2026-12-10",     # footer stamp, results page, sitemap
+    "updated": "2026-12-14",     # footer stamp, results page, sitemap
     "inventory": "2026-11-16",   # bench page
-    "links": "2026-12-10",       # useful links and the latest drivers
+    "links": "2026-12-14",       # useful links and the latest drivers
     "news": "2026-12-10",        # news page and the home page's news column
 }
 UPDATED, SITEMAP_DATE = show(DATES["updated"]), DATES["updated"]
@@ -190,11 +190,12 @@ DRIVERS = [
      "doesn't support handheld PCs, so get handheld drivers from the maker.",
      [("Release notes", "https://www.amd.com/en/resources/support-articles/release-notes/rn-rad-win-26-11-2.html"),
       ("Download page", "https://www.amd.com/en/support/download/drivers.html")]),
-    ("Intel · Arc graphics", "Arc and Core Ultra graphics", "101.9175", "WHQL", "4 Nov 2026",
-     "Full version 32.0.101.9175, now WHQL Certified. It covers Arc A- and B-series cards and Core Ultra graphics from "
-     "Meteor Lake to Panther Lake, and adds Game On support for Football Manager 27, Phantom Blade Zero and World of "
-     "Warcraft: Forever. On a handheld, check your maker's page first.",
-     [("Release notes (PDF)", "https://downloadmirror.intel.com/932449/ReleaseNotes_101.9175_WHQL.pdf"),
+    ("Intel · Arc graphics", "Arc and Core Ultra graphics", "101.9261", "WHQL", "11 Dec 2026",
+     "Full version 32.0.101.9261, WHQL Certified. It covers Arc A- and B-series cards and Core Ultra graphics from "
+     "Meteor Lake to Panther Lake, and adds Game On support for Path of Exile 2 and Silver Palace. Fixes include a "
+     "Stalzone crash after the tutorial and flickering tree shadows with ray tracing in World of Warcraft. Intel lists "
+     "visual corruption in Path of Exile 2 as a known issue. On a handheld, check your maker's page first.",
+     [("Release notes (PDF)", "https://downloadmirror.intel.com/934965/ReleaseNotes_101.9261_WHQL.pdf"),
       ("Download page", "https://www.intel.com/content/www/us/en/download/785597/intel-arc-graphics-windows.html")]),
     ("NVIDIA · GeForce", "Game Ready driver", "621.47", "WHQL", "1 Dec 2026",
      "Game Ready for Path of Exile 2, whose full release on 11 Dec brings DLSS Super Resolution and Reflex. It also "
