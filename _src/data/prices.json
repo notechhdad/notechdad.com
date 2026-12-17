@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14",
+  "checked": "2026-12-17",
   "note": "Graphics cards: US prices in US dollars. Memory and SSD: Akihabara shop prices in yen, tax included. Each percentage compares a part with its own earlier price, so exchange rates don't affect it.",
   "series": [
     {
@@ -98,7 +98,7 @@
       "currency": "USD",
       "source_name": "BestValueGPU",
       "source_url": "https://bestvaluegpu.com/history/new-and-used-rtx-5070-price-history-and-specs/",
-      "method": "BestValueGPU checks the lowest new price at Newegg every day and filters out one-off mislisted prices. Each point is that month's median of those daily lows. Its record of new prices starts in March 2026, and the November point covers only the days checked so far.",
+      "method": "BestValueGPU checks the lowest new price at Newegg every day and filters out one-off mislisted prices. Each point is that month's median of those daily lows. Its record of new prices starts in March 2026, and the current month's point covers only the days checked so far.",
       "msrp": {
         "value": 549,
         "label": "MSRP"
@@ -156,7 +156,7 @@
           "month": "2026-12",
           "value": 899,
           "url": "https://bestvaluegpu.com/history/new-and-used-rtx-5070-price-history-and-specs/",
-          "to": "2026-12-13"
+          "to": "2026-12-16"
         }
       ]
     },
@@ -256,7 +256,7 @@
       "currency": "USD",
       "source_name": "BestValueGPU",
       "source_url": "https://bestvaluegpu.com/history/new-and-used-rtx-5060-ti-16gb-price-history-and-specs/",
-      "method": "BestValueGPU checks the lowest new price at Newegg every day and filters out one-off mislisted prices. Each point is that month's median of those daily lows. Its record of new prices starts in March 2026, and the November point covers only the days checked so far.",
+      "method": "BestValueGPU checks the lowest new price at Newegg every day and filters out one-off mislisted prices. Each point is that month's median of those daily lows. Its record of new prices starts in March 2026, and the current month's point covers only the days checked so far.",
       "msrp": {
         "value": 429,
         "label": "MSRP"
@@ -309,9 +309,9 @@
         },
         {
           "month": "2026-12",
-          "value": 789,
+          "value": 799,
           "url": "https://bestvaluegpu.com/history/new-and-used-rtx-5060-ti-16gb-price-history-and-specs/",
-          "to": "2026-12-13"
+          "to": "2026-12-16"
         }
       ]
     },
@@ -326,7 +326,7 @@
       "currency": "USD",
       "source_name": "BestValueGPU",
       "source_url": "https://bestvaluegpu.com/history/new-and-used-rx-9070-xt-price-history-and-specs/",
-      "method": "BestValueGPU checks the lowest new price at Newegg every day and filters out one-off mislisted prices. Each point is that month's median of those daily lows. Its record of new prices starts in March 2026, and the November point covers only the days checked so far.",
+      "method": "BestValueGPU checks the lowest new price at Newegg every day and filters out one-off mislisted prices. Each point is that month's median of those daily lows. Its record of new prices starts in March 2026, and the current month's point covers only the days checked so far.",
       "msrp": {
         "value": 599,
         "label": "MSRP"
@@ -379,9 +379,9 @@
         },
         {
           "month": "2026-12",
-          "value": 1034,
+          "value": 1040,
           "url": "https://bestvaluegpu.com/history/new-and-used-rx-9070-xt-price-history-and-specs/",
-          "to": "2026-12-13"
+          "to": "2026-12-16"
         }
       ]
     },
@@ -396,7 +396,7 @@
       "currency": "USD",
       "source_name": "BestValueGPU",
       "source_url": "https://bestvaluegpu.com/history/new-and-used-rtx-5090-price-history-and-specs/",
-      "method": "BestValueGPU checks the lowest new price at Newegg every day and filters out one-off mislisted prices. Each point is that month's median of those daily lows. Its record of new prices starts in March 2026, and the November point covers only the days checked so far.",
+      "method": "BestValueGPU checks the lowest new price at Newegg every day and filters out one-off mislisted prices. Each point is that month's median of those daily lows. Its record of new prices starts in March 2026, and the current month's point covers only the days checked so far.",
       "caveats": "The RTX 5090 has no new price for September.",
       "msrp": {
         "value": 1999,
@@ -452,7 +452,7 @@
           "month": "2026-12",
           "value": 7200,
           "url": "https://bestvaluegpu.com/history/new-and-used-rtx-5090-price-history-and-specs/",
-          "to": "2026-12-13"
+          "to": "2026-12-16"
         }
       ]
     }

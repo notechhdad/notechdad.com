@@ -33,9 +33,9 @@ def show(iso):
 
 # ISO dates. Change one when that part of the site is re-checked; the site shows them as "14 Oct 2026".
 DATES = {
-    "updated": "2026-12-14",     # footer stamp, results page, sitemap
+    "updated": "2026-12-17",     # footer stamp, results page, sitemap
     "inventory": "2026-11-16",   # bench page
-    "links": "2026-12-14",       # useful links and the latest drivers
+    "links": "2026-12-17",       # useful links and the latest drivers
     "news": "2026-12-10",        # news page and the home page's news column
 }
 UPDATED, SITEMAP_DATE = show(DATES["updated"]), DATES["updated"]
@@ -181,14 +181,13 @@ ON_BENCH = len(HANDHELDS) + sum(count(g) for *_, g in SECTIONS)
 # ================================================================ useful links (checked on LINKS_DATE)
 # (vendor line, product, version, status tag or None, release date, note, [(link label, url)])
 DRIVERS = [
-    ("AMD · Radeon graphics", "Adrenalin Edition", "26.11.2", "WHQL", "18 Nov 2026",
-     "Adds support for Phantom Blade Zero and Crimson Desert's Charting the Unknown DLC. Fixes include Smart Access "
-     "Memory turning off after install on Windows 10, hair corruption in Phantom Blade Zero on RX 9000 series, and a "
-     "memory leak that slowed app launches. AMD says Crimson Desert won't launch on RX 6000 cards with it, and suggests "
-     "26.11.1 there. AMD's latest-driver page for the RX 6750 GRE labels 26.11.2 Recommended, while the RX 7700's "
-     "previous-drivers list still shows 26.10.1 (20 Oct 2026) as its newest Recommended release. AMD's notes say this package "
-     "doesn't support handheld PCs, so get handheld drivers from the maker.",
-     [("Release notes", "https://www.amd.com/en/resources/support-articles/release-notes/rn-rad-win-26-11-2.html"),
+    ("AMD · Radeon graphics", "Adrenalin Edition", "26.12.1", "WHQL", "16 Dec 2026",
+     "Adds support for Rayman Legends Retold, Warhammer 40,000: Dawn of War 4 and Silver Palace. Fixes include Crimson "
+     "Desert not launching on RX 6000 cards, a memory leak when apps open and close repeatedly, and driver timeouts "
+     "while streaming with OBS on RX 7000 cards. AMD lists stutter early in Overwatch 2 on RX 7000 and newer, and purple "
+     "terrain in Call of Duty: Modern Warfare 4 on RX 9000, as known issues. AMD's RX 9070 XT download page labels it "
+     "Recommended. AMD's notes say this package doesn't support handheld PCs, so get handheld drivers from the maker.",
+     [("Release notes", "https://www.amd.com/en/resources/support-articles/release-notes/rn-rad-win-26-12-1.html"),
       ("Download page", "https://www.amd.com/en/support/download/drivers.html")]),
     ("Intel · Arc graphics", "Arc and Core Ultra graphics", "101.9261", "WHQL", "11 Dec 2026",
      "Full version 32.0.101.9261, WHQL Certified. It covers Arc A- and B-series cards and Core Ultra graphics from "
@@ -207,9 +206,9 @@ DRIVERS = [
       ("617.42 announcement", "https://www.nvidia.com/en-us/geforce/news/call-of-duty-modern-warfare-4-star-wars-galactic-racer-game-ready-driver/"),
       ("Download page", "https://www.nvidia.com/en-us/geforce/drivers/")]),
 ]
-CHIPSET = ("AMD · Ryzen", "Mobile chipset drivers", "8.09.28.1124", None, "21 Oct 2026",
+CHIPSET = ("AMD · Ryzen", "Mobile chipset drivers", "8.11.26.148", None, "3 Dec 2026",
            "For Ryzen handhelds, laptops and mini PCs. If your maker publishes its own chipset package, start there.",
-           [("Release notes", "https://www.amd.com/en/resources/support-articles/release-notes/RN-RYZEN-CHIPSET-8-09-28-1124.html"),
+           [("Release notes", "https://www.amd.com/en/resources/support-articles/release-notes/RN-RYZEN-CHIPSET-8-11-26-148.html"),
             ("Download page", "https://www.amd.com/en/support/downloads/drivers.html/chipsets/laptop-chipsets/amd-ryzen-and-athlon-mobile-chipset.html")])
 MAKERS = [  # (maker, page, url)
     ("ASUS", "ROG Xbox Ally (2025)", "https://rog.asus.com/us/gaming-handhelds/rog-ally/rog-xbox-ally-2025/helpdesk_download/"),
