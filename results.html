@@ -705,10 +705,10 @@ h2.pt-h{font-size:clamp(34px,4.6vw,52px)}
 <main id="top">
 <div class="wrap">
   <div class="page-head">
-    <p class="eyebrow">9 results · updated 21 Dec 2026</p>
+    <p class="eyebrow">10 results · updated 21 Dec 2026</p>
     <h1>Results</h1>
     <p class="sec-lead">Numbers from the videos, each with the conditions it was measured under. Every claim carries a label; <a class="inline" href="method.html">the method</a> explains them.</p>
-    <ul class="jump"><li><a href="#type-handhelds">Handhelds <b>7</b></a></li><li><a href="#type-emulation">Emulation <b>1</b></a></li><li><a href="#type-egpus">eGPUs <b>1</b></a></li></ul>
+    <ul class="jump"><li><a href="#type-handhelds">Handhelds <b>7</b></a></li><li><a href="#type-emulation">Emulation <b>1</b></a></li><li><a href="#type-egpus">eGPUs <b>2</b></a></li></ul>
   </div>
   <section class="inv-sec" id="type-handhelds" aria-labelledby="type-handhelds-title">
     <div class="inv-head"><h2 id="type-handhelds-title">Handhelds</h2><span class="count">7 results</span></div>
@@ -1090,8 +1090,95 @@ h2.pt-h{font-size:clamp(34px,4.6vw,52px)}
 </div>
   </section>
   <section class="inv-sec" id="type-egpus" aria-labelledby="type-egpus-title">
-    <div class="inv-head"><h2 id="type-egpus-title">eGPUs</h2><span class="count">1 result</span></div>
-    <div class="plates"><article class="plate" id="apex-vs-rtx4060" aria-labelledby="p5-title">
+    <div class="inv-head"><h2 id="type-egpus-title">eGPUs</h2><span class="count">2 results</span></div>
+    <div class="plates"><article class="plate" id="gpd-box-g2-vs-desktop" aria-labelledby="p10-title">
+          <div class="plate-head">
+            <h3 id="p10-title">GPD BOX + G2 eGPU dock with an RTX 5090 vs my gaming desktop</h3>
+            <span class="tag t-ok">Verified</span>
+          </div>
+          <dl class="cond">
+            <div><dt>Setups</dt><dd>1 Box: GPD BOX mini PC alone (Core Ultra 7 356H at its 80 W setting, 32 GB). 2 Box + Dock: the same Box with the GPD G2 dock and an ASUS ROG Matrix RTX 5090, over MCIO (PCIe 4.0 on 8 lanes) or USB4 v2 (80 Gb/s). 3 PC: Ryzen 9 9950X3D, 128 GB, ROG Astral RTX 5090 (PCIe 5.0 on 8 lanes)</dd></div>
+            <div><dt>Games</dt><dd>Eight games, Medium settings. DLSS Balanced on the RTX 5090 setups, XeSS or FSR Balanced on the Box alone. Frame generation off</dd></div>
+            <div><dt>Runs</dt><dd>Median of three counted runs after a warm-up, recorder closed</dd></div>
+            <div><dt>Drivers</dt><dd>NVIDIA 617.42 on the dock, 621.47 on the PC; Intel 32.0.101.9175 on the Box alone</dd></div>
+            <div><dt>BIOS</dt><dd>GPD BOX BIOS 2.18, MCIO port set to Gen4 for the MCIO runs</dd></div>
+            <div><dt>Power</dt><dd>Smart plug at the wall, one reading every 5 seconds</dd></div>
+            <div><dt>Units</dt><dd>Mine</dd></div>
+            <div><dt>Tested</dt><dd>6 to 19 Dec 2026</dd></div>
+            <div><dt>Video</dt><dd>20 Dec 2026</dd></div>
+          </dl>
+          <div class="plate-body">
+            <h4 class="subhead-label">1920x1080: average fps</h4>
+            <div class="tbl">
+              <table>
+                <thead><tr><th scope="col">Game</th><th scope="col">Box alone</th><th scope="col">Dock, MCIO</th><th scope="col">Dock, USB4 v2</th><th scope="col">PC</th><th scope="col">MCIO share of the PC</th></tr></thead>
+                <tbody>
+                  <tr><td>Phantom Blade Zero</td><td>55.96</td><td>203.65</td><td>187.48</td><td>274.81</td><td>74%</td></tr>
+                  <tr><td>Cyberpunk 2077</td><td>49.25</td><td>152.56</td><td>149.38</td><td>201.38</td><td>76%</td></tr>
+                  <tr><td>Forza Horizon 6</td><td>41</td><td>128</td><td>116</td><td>187</td><td>68%</td></tr>
+                  <tr><td>Onimusha: Way of the Sword</td><td>30.97</td><td>149.94</td><td>128.77</td><td>218.05</td><td>69%</td></tr>
+                  <tr><td>Assassin's Creed Black Flag Resynced</td><td>29</td><td>137</td><td>124</td><td>198</td><td>69%</td></tr>
+                  <tr><td>Black Myth: Wukong</td><td>30</td><td>176</td><td>176</td><td>239</td><td>74%</td></tr>
+                  <tr><td>Crimson Desert</td><td>17.9</td><td>142.67</td><td>144.3</td><td>188</td><td>76%</td></tr>
+                  <tr><td>Gears of War: E-Day</td><td>25.4</td><td>110.96</td><td>103.71</td><td>144.37</td><td>77%</td></tr>
+                  <tr><td><b>Mean of the eight</b></td><td><b>34.9</b></td><td><b>150.1</b></td><td><b>141.2</b></td><td><b>206.3</b></td><td><b>73%</b></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <h4 class="subhead-label" style="margin-top:28px">3840x2160: average fps (the Box alone was not tested at 4K)</h4>
+            <div class="tbl">
+              <table>
+                <thead><tr><th scope="col">Game</th><th scope="col">Dock, MCIO</th><th scope="col">Dock, USB4 v2</th><th scope="col">PC</th><th scope="col">MCIO share of the PC</th></tr></thead>
+                <tbody>
+                  <tr><td>Phantom Blade Zero</td><td>173.23</td><td>127.31</td><td>198.29</td><td>87%</td></tr>
+                  <tr><td>Cyberpunk 2077</td><td>152.03</td><td>149.78</td><td>201.29</td><td>76%</td></tr>
+                  <tr><td>Forza Horizon 6</td><td>121</td><td>115</td><td>185</td><td>65%</td></tr>
+                  <tr><td>Onimusha: Way of the Sword</td><td>148.87</td><td>127.66</td><td>184.96</td><td>80%</td></tr>
+                  <tr><td>Assassin's Creed Black Flag Resynced</td><td>132</td><td>123</td><td>180</td><td>73%</td></tr>
+                  <tr><td>Black Myth: Wukong</td><td>170</td><td>155</td><td>180</td><td>94%</td></tr>
+                  <tr><td>Crimson Desert</td><td>137.23</td><td>124.53</td><td>141</td><td>97%</td></tr>
+                  <tr><td>Gears of War: E-Day</td><td>106.9</td><td>94.85</td><td>136.86</td><td>78%</td></tr>
+                  <tr><td><b>Mean of the eight</b></td><td><b>142.7</b></td><td><b>127.1</b></td><td><b>175.9</b></td><td><b>81%</b></td></tr>
+                  <tr><td>Cyberpunk 2077, path tracing, DLSS Quality</td><td>66.51</td><td>54.96</td><td>71.03</td><td>94%</td></tr>
+                  <tr><td>Black Myth: Wukong, Cinematic, full ray tracing</td><td>46</td><td>69</td><td>75</td><td>61%</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="note">USB4 v2 against MCIO, same Box, dock, card and settings, means of the eight games: 6% behind at 1920x1080 and 11% behind at 3840x2160. The largest gap, Phantom Blade Zero at 4K (27% behind), repeated in a second session. Black Myth: Wukong at Cinematic with full ray tracing is the one test where USB4 v2 won. Resizable BAR, which comes up off over MCIO and on over USB4 v2, is the main suspect, not a proven cause.</p>
+            <h4 class="subhead-label" style="margin-top:28px">Wall power and weight</h4>
+            <div class="tbl">
+              <table>
+                <thead><tr><th scope="col">Measure</th><th scope="col">Box alone</th><th scope="col">Dock, MCIO</th><th scope="col">PC</th><th scope="col">MCIO share of the PC</th></tr></thead>
+                <tbody>
+                  <tr><td>Mean of the eight games, 1920x1080</td><td>45 W</td><td>285 W</td><td>572 W</td><td>50%</td></tr>
+                  <tr><td>Mean of the eight games, 3840x2160</td><td>–</td><td>443 W</td><td>737 W</td><td>60%</td></tr>
+                  <tr><td>Idle</td><td>8 W</td><td>49 W</td><td>222 W</td><td>22%</td></tr>
+                  <tr><td>Weight</td><td>1.0 kg</td><td>5.9 kg (Box, dock and card)</td><td>29.5 kg</td><td>20%</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <h4 class="subhead-label" style="margin-top:28px">Beyond games (median of three runs)</h4>
+            <div class="tbl">
+              <table>
+                <thead><tr><th scope="col">Test</th><th scope="col">Box alone</th><th scope="col">Dock, MCIO</th><th scope="col">PC</th></tr></thead>
+                <tbody>
+                  <tr><td>3DMark Steel Nomad</td><td>599</td><td>15,200</td><td>14,668</td></tr>
+                  <tr><td>3DMark Speed Way</td><td>547</td><td>14,738</td><td>15,061</td></tr>
+                  <tr><td>3DMark Time Spy Extreme, overall</td><td>1,530</td><td>18,844</td><td>21,315</td></tr>
+                  <tr><td>3DMark PCI Express test, GB/s</td><td>–</td><td>13.99</td><td>28.92</td></tr>
+                  <tr><td>Blender Benchmark, samples/min (sum of three scenes)</td><td>541.29</td><td>19,973.96</td><td>19,691.62</td></tr>
+                  <tr><td>PugetBench for DaVinci Resolve, Basic</td><td>47,992</td><td>126,353</td><td>172,512</td></tr>
+                  <tr><td>Procyon AI Computer Vision 2.0</td><td>795</td><td>16,060</td><td>15,392</td></tr>
+                  <tr><td>Cinebench 2026, every core</td><td>4,862</td><td>4,761</td><td>9,033</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="note">This is setup against setup, not a test of the dock alone. Between the dock setup and the PC the processor, memory (32 GB against 128 GB), RTX 5090 model (ROG Matrix against ROG Astral), driver (617.42 against 621.47), link (PCIe 4.0 on 8 lanes over MCIO against PCIe 5.0 on 8 lanes in the slot), Resizable BAR (off against on) and Windows version all differ, and no cause is given for any gap. Where the dock scores above the PC in a card-bound test, the cards are different models, so it does not show a dock beating a desktop slot. The two ports were tested as they come up, and the gaps may not carry over to other docks, cards or PCs.</p>
+            <p class="note">The Box alone runs XeSS (FSR in Onimusha) and the RTX 5090 setups run DLSS: each as you would run it, not pixel for pixel. PC wall power is from one extra metered run per game and resolution; Box and dock figures are means over the counted runs. Handheld PCs on the G2 were not tested. A repaired RTX 5090 Founders Edition was seen in the dock on 19 Dec; no figure here comes from it.</p>
+            <p class="src">Source: the video's results workbook · <a href="https://www.youtube.com/watch?v=0k89xb-F_U0" target="_blank" rel="noopener">Watch the video ↗</a></p>
+          </div>
+        </article>
+<article class="plate" id="apex-vs-rtx4060" aria-labelledby="p5-title">
           <div class="plate-head">
             <h3 id="p5-title">OneXFly Apex vs an RTX 4060 eGPU setup</h3>
             <span class="tag t-ok">Verified</span>

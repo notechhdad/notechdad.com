@@ -473,6 +473,16 @@ RESULTS = [
               '<li><span>Gameplay passed, save/load unchecked</span><span class="res res-warn"><span aria-hidden="true">?</span> 1</span></li>'
               '<li><span>Unresolved: repeated freezes</span><span class="res res-bad"><span aria-hidden="true">✕</span> 2</span></li>'
               '</ul>')},
+    {"slug": "gpd-box-g2-vs-desktop", "type": "eGPUs", "video": "0k89xb-F_U0", "tag": ("t-ok", "Verified"),
+     "title": "GPD BOX + G2 eGPU dock with an RTX 5090 vs my gaming desktop",
+     "finding": "Across eight games the mini PC and dock over MCIO reach 73% of the desktop's average fps at 1920x1080 and 81% at 3840x2160, on 50 to 60% of the wall power. USB4 v2 runs 6% and 11% behind MCIO.",
+     "meta": "Dec 2026 · Eight games, Medium, DLSS Balanced, three counted runs, setup against setup",
+     "mini": ('<ul class="bars">'
+              '<li><div class="bar-top"><span>Desktop PC<small>RTX 5090 in the slot</small></span><b>206.3</b></div><div class="track" aria-hidden="true"><span class="fill" style="width:82.5%"></span></div></li>'
+              '<li><div class="bar-top"><span>Box + G2, MCIO<small>RTX 5090 in the dock</small></span><b>150.1</b></div><div class="track" aria-hidden="true"><span class="fill" style="width:60%"></span></div></li>'
+              '<li><div class="bar-top"><span>Box + G2, USB4 v2<small>RTX 5090 in the dock</small></span><b>141.2</b></div><div class="track" aria-hidden="true"><span class="fill" style="width:56.5%"></span></div></li>'
+              '<li><div class="bar-top"><span>GPD BOX alone<small>Intel graphics</small></span><b>34.9</b></div><div class="track" aria-hidden="true"><span class="fill" style="width:14%"></span></div></li>'
+              '</ul><p class="cap">Mean of eight games at 1920x1080, average fps. Bars run from 0 to 250 fps.</p>')},
     {"slug": "wow-forever-three-handhelds", "type": "Handhelds", "video": "vUegjZQ2Pr0", "tag": ("t-ok", "Verified"),
      "title": "WoW Forever: OneXFly Apex vs X2 Mini Pro vs OneXPlayer 3",
      "finding": "Plugged in, the OneXFly Apex and X2 Mini Pro are level at 69 fps at 80 W, and the OneXPlayer 3 makes 48 fps at 40 W. At 15 W on battery the order flips: 28 fps on the OneXPlayer 3, 21 on the X2 Mini Pro and 18 on the Apex.",
