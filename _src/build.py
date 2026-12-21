@@ -36,7 +36,7 @@ DATES = {
     "updated": "2026-12-21",     # footer stamp, results page, sitemap
     "inventory": "2026-11-16",   # bench page
     "links": "2026-12-21",       # useful links and the latest drivers
-    "news": "2026-12-10",        # news page and the home page's news column
+    "news": "2026-12-21",        # news page and the home page's news column
 }
 UPDATED, SITEMAP_DATE = show(DATES["updated"]), DATES["updated"]
 INV_DATE, LINKS_DATE, NEWS_DATE = show(DATES["inventory"]), show(DATES["links"]), show(DATES["news"])
@@ -331,7 +331,7 @@ FB_POPULAR = {  # bench section id: popular devices that aren't in the inventory
 
 # ================================================================ videos
 # data/videos.json: {"checked": ISO date, "videos": [{"id", "title" (as on YouTube), "published" (UTC date),
-# "seconds", "views"}]}. Long-form only; Shorts are linked, not listed.
+# "seconds", "views"}]}. Long-form only; Shorts live in data/shorts.json.
 VDATA = json.loads((SRC / "data" / "videos.json").read_text())
 EXPORT_DATE = show(VDATA["checked"])
 
@@ -448,6 +448,18 @@ def load_videos():
 
 VIDEOS = load_videos()
 VBYID = {v["id"]: v for v in VIDEOS}
+
+# data/shorts.json: {"checked": ISO date, "shorts": [{"id", "title" (as on YouTube), "published" (UTC date),
+# "seconds", "views"}]}. Public Shorts; the videos page shows the newest SHORTS_SHOWN.
+SDATA = json.loads((SRC / "data" / "shorts.json").read_text())
+SHORTS_SHOWN = 8
+
+def load_shorts():
+    out = [{"id": v["id"], "title": clean_title(v["title"]) or v["title"], "dur": v["seconds"], "views": v["views"],
+            "date": datetime.strptime(v["published"], "%Y-%m-%d")} for v in SDATA["shorts"]]
+    return sorted(out, key=lambda v: v["date"], reverse=True)
+
+SHORTS = load_shorts()
 
 # ================================================================ results
 RESULT_TYPES = ["Handhelds", "Emulation", "eGPUs", "Mini PCs"]
@@ -723,6 +735,14 @@ def video_card(v, with_blurb=False):
             f'<span class="vc-meta"><time datetime="{v["date"]:%Y-%m-%d}">{day(v["date"])}</time> · {fmt_dur(v["dur"])}</span>'
             f'{blurb}<span class="vc-go">{go}</span></a></li>')
 
+def short_card(v):
+    img = f'<img data-yt src="https://i.ytimg.com/vi/{v["id"]}/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">'
+    return (f'        <li class="sc"><a href="https://www.youtube.com/shorts/{v["id"]}" target="_blank" rel="noopener">'
+            f'<span class="vthumb sthumb" aria-hidden="true"><span class="fb">No_Tech-Dad</span>{img}'
+            f'<span class="dur">{fmt_dur(v["dur"])}</span></span>'
+            f'<span class="vc-title">{e(v["title"])}</span>'
+            f'<span class="vc-meta"><time datetime="{v["date"]:%Y-%m-%d}">{day(v["date"])}</time></span></a></li>')
+
 def driver_card(d):
     vendor, name, ver, status, date, note, links = d
     cls = "t-warn" if status and "beta" in status.lower() else "t-plain"
@@ -864,12 +884,16 @@ def videos_main():
                      "Every long-form video on the channel, newest first. The ones with a page here carry their "
                      "numbers, test conditions and chapters. The rest open on YouTube.")
     shorts = (f'<p class="otw vshorts"><b>Shorts</b><a class="inline" href="{CHANNEL}/shorts" target="_blank" '
-              f'rel="noopener">See the Shorts on YouTube ↗</a></p>')
+              f'rel="noopener">See all {len(SHORTS)} Shorts on YouTube ↗</a></p>')
+    srow = "\n".join(short_card(v) for v in SHORTS[:SHORTS_SHOWN])
+    shorts_sec = section("shorts", "Latest Shorts", "", f'<ul class="sgrid">{chr(10)}{srow}{chr(10)}      </ul>' + shorts,
+                         None)
     return f"""<main id="top">
 <div class="wrap">
 {head}
 {section("most", "Most watched", "", f'<ul class="vgrid2">{chr(10)}{most}{chr(10)}      </ul>', None)}
-{section("all", "All videos", "", f'<ul class="vgrid2">{chr(10)}{allv}{chr(10)}      </ul>' + shorts, len(VIDEOS), ("video", "videos"))}
+{section("all", "All videos", "", f'<ul class="vgrid2">{chr(10)}{allv}{chr(10)}      </ul>', len(VIDEOS), ("video", "videos"))}
+{shorts_sec}
   <p class="held">Want a video on something? <a class="inline" href="feedback.html">Tell me what to test next</a>.</p>
 </div>
 </main>"""

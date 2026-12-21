@@ -11,6 +11,7 @@ notechdad.com is the website of the No_Tech-Dad YouTube channel. The presenter's
 | `_src/web/pages/` | Hand-written parts. `home.html` has the hero, the three news rows, the feedback call-out and the about strip. `news_body.html` is the news page. `about_body.html`, `method_legend.html` and `method_proto.html` are the About and Method pages. |
 | `_src/web/results/` | One lab plate per published result. |
 | `_src/data/videos.json` | Long-form videos (over three minutes): id, title as on YouTube, published (UTC date), seconds, views. Public data only. |
+| `_src/data/shorts.json` | Public Shorts: id, title as on YouTube, published (UTC date), seconds, views. The videos page shows the newest eight in its "Latest Shorts" row. |
 | `_src/data/prices.json`, `_src/tracker.py` | The price tracker's readings, and the code that draws its charts on the news page and its tiles on the home page. See "Price tracker" below. |
 | `downloads/` | The PBZ Bench download (one zip, the current version) and its `SHA256SUMS.txt`. The build never touches it, but the Tools page links to the zip, so the build fails if the file is missing. |
 | `_src/report.py` | Prints what changed, old -> new: dates, drivers, every price point, videos and new news items. The refresh report is written from its output. Read-only. |
@@ -87,6 +88,7 @@ The terms on the page (`web/pages/pbz_terms.html`) match LICENSE.txt in the zip;
 2. **Videos: publish directly.**
    - List the channel's public videos with vidIQ. The channel ID is UCHUSIWR4B_VIB-3YpeTM0EQ.
    - Add each new long-form video to `data/videos.json`, refresh every view count, and set `"checked"` to today.
+   - List the channel's Shorts with vidIQ too (video format "short"). Add each new Short to `data/shorts.json`, refresh every view count, and set its `"checked"` to today. Shorts get no blurb.
    - For each new video, add a `BLURBS` entry in `build.py`. Write one or two sentences from that video's own YouTube description, in the owner's words and lightly trimmed. Skip edit notes, links and hashtags.
    - The home page's newest video and the latest-videos row update themselves from the data.
    - If a new video's description publishes its test numbers and conditions, add a result plate: a file in `web/results/` and a `RESULTS` entry in `build.py`, in the format of the existing plates (see `atlas8-vs-onexplayer3`). Otherwise, say in the report that the result waits on the owner's numbers.

@@ -665,6 +665,17 @@ h2.pt-h{font-size:clamp(34px,4.6vw,52px)}
 .promo-line .promo-note{display:block;color:var(--fg-2);font-size:12.5px;margin-top:2px}
 .vc-promo{display:block;font-size:13px;padding:4px 8px;margin:6px 0 2px}
 
+/* Latest Shorts row (videos page): vertical cards, scroll sideways on small screens */
+.sgrid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:16px}
+.sc a{display:block;color:inherit;text-decoration:none}
+.sc .sthumb{aspect-ratio:9/16;margin-bottom:8px}
+.sc .sthumb .fb{display:none}
+.sc .sthumb .dur{right:6px;bottom:6px;padding:4px 6px;font-size:11px}
+.sc .vc-title{display:block;font-size:14px;line-height:1.3}
+.sc a:hover .vc-title,.sc a:focus-visible .vc-title{text-decoration:underline}
+@media (max-width:1100px){.sgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:560px){.sgrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:6px}.sc{flex:0 0 42%;scroll-snap-align:start}}
+
 </style>
 </head>
 <body>
@@ -737,7 +748,20 @@ h2.pt-h{font-size:clamp(34px,4.6vw,52px)}
         <li class="vc"><a href="https://www.youtube.com/watch?v=9sxy1SWTXe8" target="_blank" rel="noopener"><span class="vthumb" aria-hidden="true"><span class="fb">No_Tech-Dad</span><img data-yt src="https://i.ytimg.com/vi/9sxy1SWTXe8/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"></span><span class="vc-title">PC Upgrade For Content Creation</span><span class="vc-meta"><time datetime="2026-06-28">28 Jun 2026</time> · 34:28</span><span class="vc-blurb">Three upgrades in one sitting, plus a DIY bonus build: the storage and capture pipeline rebuilt, with the PCIe lane details most upgrade videos skip.</span><span class="vc-go">Watch on YouTube ↗</span></a></li>
         <li class="vc"><a href="https://www.youtube.com/watch?v=vcEb5bAYO1k" target="_blank" rel="noopener"><span class="vthumb" aria-hidden="true"><span class="fb">No_Tech-Dad</span><img data-yt src="https://i.ytimg.com/vi/vcEb5bAYO1k/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"></span><span class="vc-title">OneXFly Apex — &quot;Beyond the Handheld&quot;</span><span class="vc-meta"><time datetime="2026-06-25">25 Jun 2026</time> · 49:34</span><span class="vc-blurb">Not a Steam Deck rival: a Strix Halo workstation with joysticks. My whole creator pipeline, from capture to 4K editing to a 70-billion-parameter AI model, off an 8-inch handheld.</span><span class="vc-go">Watch on YouTube ↗</span></a></li>
         <li class="vc"><a href="https://www.youtube.com/watch?v=TD_gO9E-Ju0" target="_blank" rel="noopener"><span class="vthumb" aria-hidden="true"><span class="fb">No_Tech-Dad</span><img data-yt src="https://i.ytimg.com/vi/TD_gO9E-Ju0/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"></span><span class="vc-title">My First Video: AAAANNNDDD ANOTHER TECH REVIEWER</span><span class="vc-meta"><time datetime="2026-06-15">15 Jun 2026</time> · 27:52</span><span class="vc-blurb">Welcome to my first video. It took 60-plus deleted recordings, 25 thumbnails and six to eight weeks of work to get here.</span><span class="vc-go">Watch on YouTube ↗</span></a></li>
-      </ul><p class="otw vshorts"><b>Shorts</b><a class="inline" href="https://www.youtube.com/@no_tech-dad/shorts" target="_blank" rel="noopener">See the Shorts on YouTube ↗</a></p>
+      </ul>
+  </section>
+  <section class="inv-sec" id="shorts" aria-labelledby="shorts-title">
+    <div class="inv-head"><h2 id="shorts-title">Latest Shorts</h2></div>
+    <ul class="sgrid">
+        <li class="sc"><a href="https://www.youtube.com/shorts/pfNnvRgS2Ko" target="_blank" rel="noopener"><span class="vthumb sthumb" aria-hidden="true"><span class="fb">No_Tech-Dad</span><img data-yt src="https://i.ytimg.com/vi/pfNnvRgS2Ko/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="dur">0:25</span></span><span class="vc-title">The Hidden 40 fps Cap on My OneXPlayer 3</span><span class="vc-meta"><time datetime="2026-12-04">4 Dec 2026</time></span></a></li>
+        <li class="sc"><a href="https://www.youtube.com/shorts/uNVGmmoXXAE" target="_blank" rel="noopener"><span class="vthumb sthumb" aria-hidden="true"><span class="fb">No_Tech-Dad</span><img data-yt src="https://i.ytimg.com/vi/uNVGmmoXXAE/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="dur">0:33</span></span><span class="vc-title">Same 15 Watts, and the Order Flips</span><span class="vc-meta"><time datetime="2026-12-04">4 Dec 2026</time></span></a></li>
+        <li class="sc"><a href="https://www.youtube.com/shorts/fIiLOQBSog0" target="_blank" rel="noopener"><span class="vthumb sthumb" aria-hidden="true"><span class="fb">No_Tech-Dad</span><img data-yt src="https://i.ytimg.com/vi/fIiLOQBSog0/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="dur">1:00</span></span><span class="vc-title">Everyday Tools for Tech Creators: 3 Stands That Hold My Cameras 🎥</span><span class="vc-meta"><time datetime="2026-12-01">1 Dec 2026</time></span></a></li>
+        <li class="sc"><a href="https://www.youtube.com/shorts/zaX-A5teWHM" target="_blank" rel="noopener"><span class="vthumb sthumb" aria-hidden="true"><span class="fb">No_Tech-Dad</span><img data-yt src="https://i.ytimg.com/vi/zaX-A5teWHM/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="dur">1:14</span></span><span class="vc-title">The future of handheld storage has a price problem</span><span class="vc-meta"><time datetime="2026-11-29">29 Nov 2026</time></span></a></li>
+        <li class="sc"><a href="https://www.youtube.com/shorts/mU9JFmiuao0" target="_blank" rel="noopener"><span class="vthumb sthumb" aria-hidden="true"><span class="fb">No_Tech-Dad</span><img data-yt src="https://i.ytimg.com/vi/mU9JFmiuao0/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="dur">0:25</span></span><span class="vc-title">Everyday Tools for Comfy Handheld Gaming: The Arm Rest 🎮</span><span class="vc-meta"><time datetime="2026-11-29">29 Nov 2026</time></span></a></li>
+        <li class="sc"><a href="https://www.youtube.com/shorts/jT5E9xpIqoU" target="_blank" rel="noopener"><span class="vthumb sthumb" aria-hidden="true"><span class="fb">No_Tech-Dad</span><img data-yt src="https://i.ytimg.com/vi/jT5E9xpIqoU/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="dur">0:30</span></span><span class="vc-title">Half a frame short: Black Myth: Wukong at 15 W on the Arc G3</span><span class="vc-meta"><time datetime="2026-11-29">29 Nov 2026</time></span></a></li>
+        <li class="sc"><a href="https://www.youtube.com/shorts/e3mT8luFrgQ" target="_blank" rel="noopener"><span class="vthumb sthumb" aria-hidden="true"><span class="fb">No_Tech-Dad</span><img data-yt src="https://i.ytimg.com/vi/e3mT8luFrgQ/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="dur">0:32</span></span><span class="vc-title">The lead drops from 29% to 7%: Arc G3 vs Arc G3 Extreme</span><span class="vc-meta"><time datetime="2026-11-29">29 Nov 2026</time></span></a></li>
+        <li class="sc"><a href="https://www.youtube.com/shorts/ZhaiJBG56_A" target="_blank" rel="noopener"><span class="vthumb sthumb" aria-hidden="true"><span class="fb">No_Tech-Dad</span><img data-yt src="https://i.ytimg.com/vi/ZhaiJBG56_A/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="dur">0:58</span></span><span class="vc-title">Game Bar would not go: three tries on the Acer Predator Atlas 8</span><span class="vc-meta"><time datetime="2026-11-29">29 Nov 2026</time></span></a></li>
+      </ul><p class="otw vshorts"><b>Shorts</b><a class="inline" href="https://www.youtube.com/@no_tech-dad/shorts" target="_blank" rel="noopener">See all 43 Shorts on YouTube ↗</a></p>
   </section>
   <p class="held">Want a video on something? <a class="inline" href="feedback.html">Tell me what to test next</a>.</p>
 </div>
