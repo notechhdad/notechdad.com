@@ -33,7 +33,7 @@ def show(iso):
 
 # ISO dates. Change one when that part of the site is re-checked; the site shows them as "14 Oct 2026".
 DATES = {
-    "updated": "2026-12-17",     # footer stamp, results page, sitemap
+    "updated": "2026-12-21",     # footer stamp, results page, sitemap
     "inventory": "2026-11-16",   # bench page
     "links": "2026-12-17",       # useful links and the latest drivers
     "news": "2026-12-10",        # news page and the home page's news column
@@ -337,6 +337,7 @@ EXPORT_DATE = show(VDATA["checked"])
 
 # One line per long-form video, in Nizzel's words from that video's YouTube description (lightly trimmed).
 BLURBS = {
+    "0k89xb-F_U0": "Can a 1 kg mini PC with an RTX 5090 in an external dock replace my gaming desktop? Short answer: no. But across eight games it reached 73% of the desktop's average FPS at 1920 × 1080 and 81% at 3840 × 2160, on 50 to 60% of the wall power and a fifth of the weight.",
     "vUegjZQ2Pr0": "Three OneXPlayer handhelds fight for the crown in WoW Forever: OneXFly Apex, OneXPlayer X2 Mini Pro and OneXPlayer 3. Plugged in, the 80 W pair are level; turn everything down to 15 W on battery and the order flips.",
     "Zjlhdm9FALY": "Acer Predator Atlas 8 (Intel Arc G3) vs OneXPlayer 3 (Intel Arc G3 Extreme): six games, same settings, watts matched game by game. The Arc G3 Extreme leads by 29.2% on average at the high tier, about 35 W; at 15 W the lead is 7.3%, and four of the six games are within about 5%.",
     "MbDr01CSBNk": "GPD Win 5 vs OneXPlayer X2 Mini Pro: the same chip in both, the Ryzen AI Max+ 388 with the Radeon 8060S, at the same watts. Seven games, on battery and plugged in. Which one takes the Strix Halo crown?",
