@@ -34,7 +34,7 @@ def show(iso):
 # ISO dates. Change one when that part of the site is re-checked; the site shows them as "14 Oct 2026".
 DATES = {
     "updated": "2026-12-21",     # footer stamp, results page, sitemap
-    "inventory": "2026-11-16",   # bench page
+    "inventory": "2026-12-21",   # bench page
     "links": "2026-12-21",       # useful links and the latest drivers
     "news": "2026-12-21",        # news page and the home page's news column
 }
@@ -107,13 +107,15 @@ SECTIONS = [
     ("android", "Android handhelds", "", [(None, [
         ("H17", "AYANEO Pocket AIR Mini", "", ""), ("H21", "AYANEO KONKR Pocket BLOCK", "", ""),
         ("H34", "AYANEO KONKR Pocket ADVANCE", "", ""),
-        ("H18", "AYN Thor", "", ""), ("H19", "AYN Odin 3", "", "")])]),
+        ("H18", "AYN Thor Max", "", ""), ("H19", "AYN Odin 3", "", ""),
+        ("H35", "Anbernic RG DDS", "", ""), (None, "Retroid Pocket Duo GC", "8 GB · 128 GB", ""),
+        (None, "AYANEO Pocket Vert", "", "")])]),
     ("consoles", "Consoles", "", [
         ("Sony", [("C08", "PlayStation 5 Pro", "", ""),
                   ("C09", "PlayStation 4 Pro", "500 Million Limited Edition", ""), ("H32", "PlayStation Vita", "", ""),
                   ("H33", "PlayStation Portable (PSP)", "", "")]),
-        ("Nintendo", [("H29", "Nintendo Switch 2", "", ""), ("H30", "Nintendo Switch", "", ""),
-                      ("H31", "Nintendo Switch Lite", "", "")])]),
+        ("Nintendo", [("H29", "Nintendo Switch 2", "", ""), ("H30", "Nintendo Switch OLED", "", ""),
+                      ("H31", "Nintendo Switch Lite", "", ""), (None, "Nintendo 3DS", "", "")])]),
     ("mini-pcs", "Mini PCs", "", [(None, [
         ("C01", "Minisforum AI X1 Pro", "Ryzen AI 9 HX 470", "OCuLink"),
         ("C03", "Beelink GTi15 Ultra", "", ""),
@@ -123,17 +125,20 @@ SECTIONS = [
     ("desktop", "Desktop test bench", "", [(None, [
         ("C06", "ASUS ROG Crosshair X870E Hero", "Motherboard", ""),
         (None, "ASUS ROG Crosshair X870E Hero BTF", "Motherboard", ""),
-        (None, "AMD Ryzen 9 9950X3D2", "Processor", ""),
+        (None, "AMD Ryzen 9 9950X3D", "Processor", "In the gaming desktop"),
+        (None, "AMD Ryzen 9 9950X3D2", "Processor", "For the Matrix open-bench build with the BTF board"),
         ("C07", "Open-air test bench", "Frame", "")])]),
     ("gpus", "Graphics cards", "", [(None, [
         ("G01", "ASUS ROG Astral RTX 5090", "", ""), (None, "ASUS ROG Matrix Platinum RTX 5090", "", ""),
+        (None, "ASUS ROG Astral RTX 5080", "", ""), (None, "NVIDIA RTX 5080 Founders Edition", "", ""),
+        (None, "RTX 3090", "", ""), (None, "PowerColor Red Devil RX 9070 XT", "", ""),
         (None, "ASUS ROG Matrix Platinum RTX 4090", "24 GB", ""), ("G03", "NVIDIA RTX 5090 Founders Edition", "", ""),
         ("G06", "NVIDIA RTX 4090 Founders Edition", "", ""), ("G07", "RTX 5070", "", ""), ("G13", "RTX 5070 Ti", "", ""),
-        ("G04", "RTX 4070 Super", "", ""), ("G12", "RTX 5060 Ti", "", ""), ("G05", "RTX 4060", "", ""),
+        ("G04", "RTX 4070", "", ""), ("G12", "RTX 5060 Ti", "", ""), ("G05", "RTX 4060", "", ""),
         ("G08", "RTX 5050", "", "")])]),
     ("egpus", "External GPUs", "", [(None, [
         ("G09", "ASUS ROG XG Mobile", "RTX 5090", ""), (None, "OneXGPU 2", "EVA-02 Edition", ""),
-        ("G11", "AORUS RTX 5060 Ti eGPU", "", "")])]),
+        ("G11", "AORUS RTX 5060 Ti eGPU", "", ""), ("G10", "MOREFINE 5090M", "", "")])]),
     ("docks", "Docks", "", [
         ("eGPU docks", [("D01", "Minisforum DEG2", "", ""), ("D02", "AOOSTAR AG03", "OCuLink", ""),
                         ("D03", "UGREEN Link Station", "", ""),
@@ -145,7 +150,8 @@ SECTIONS = [
         ("M01", "ASUS ROG Strix XG32UCWMG", "32-inch", ""), ("M02", "ASUS ROG Swift PG27UCDM", "27-inch", "Used in portrait"),
         ("M06", "UPERFECT portable monitor", "16-inch", ""), ("M07", "Aura dual-screen display", "16-inch", ""),
         ("M03", "Arzopa portable monitor", "", ""), ("M04", "Minisforum dual-screen portable monitor", "", ""),
-        ("M05", "Wiseco AMOLED USB-C screen", "7-inch", "Second screen")])]),
+        ("M05", "Wiseco AMOLED USB-C screen", "7-inch", "Second screen"),
+        (None, "ASUS ROG XG17APHE", "Portable monitor", "")])]),
     ("power", "Power and measurement", "", [(None, [
         ("P04", "TP-Link Tapo P110M ×2", "Smart plug with energy monitoring", "Wall power for each setup"),
         ("P01", "Anker Prime charger", "160W", ""), ("P02", "CUKTECH 30 Ultra charger", "300W", ""),
@@ -158,18 +164,17 @@ SECTIONS = [
         ("F01", "Sony FX30", "Main camera", ""), ("F02", "Sony ZV-E10 II", "Second camera", ""),
         ("F07", "iPhone 17 Pro", "Camera and teleprompter", ""), ("F06", "Insta360 Luna Ultra", "Gimbal camera", ""),
         ("F03", "Insta360 GO 3S", "POV camera", ""), ("F04", "Insta360 Link 2C Pro", "Webcam", ""),
-        ("F09", "Hollyland Lark M2", "Wireless mics", ""), ("F10", "BOYA wireless mic", "Wireless mic", ""),
+        ("F09", "Hollyland Lark M2", "Wireless mics", ""), (None, "RØDE Wireless Pro", "Wireless mics", ""), ("F10", "BOYA wireless mic", "Wireless mic", ""),
         ("F11", "Elgato Key Light ×3", "Lighting", ""),
-        ("F13", "Blackmagic DeckLink Quad HDMI Recorder", "Capture card", "")])]),
+        ("F13", "Blackmagic DeckLink Quad HDMI Recorder", "Capture card", ""),
+        (None, "Elgato 4K X", "Capture card", "For consoles")])]),
 ]
 SOFTWARE = "DaVinci Resolve · OBS Studio · CapFrameX · HWiNFO64 · RTSS · Blackmagic Camera"
 INCOMING = [  # asset, device, details, status, chip class, bench section it will join (for the feedback page)
     ("C04", "Piston V", "Ryzen AI 9 HX 370 · 64 GB · 4 TB", "Backed · est. Jan 2027", "t-mute", "mini-pcs"),
-    ("H35", "Anbernic RG DDS", "", "Ordered", "t-info", "android"),
     ("G14", "ASUS UGen Arc Pro B70", "32 GB", "Ordered", "t-info", "gpus"),
     ("D13", "ASUS ROG XG Station 3", "Thunderbolt 5 eGPU dock", "Ordered", "t-info", "docks"),
-    (None, "Retroid Pocket Duo GC", "8 GB · 128 GB", "On the way", "t-info", "android"),
-    ("G10", "MOREFINE 5090M", "", "On the way", "t-info", "egpus"),
+    (None, "GPD Win Mini Ultra", "", "Backed", "t-mute", "handhelds"),
 ]
 # An asset id of None means Moe hasn't assigned one yet: the bench shows a dash. Never make one up.
 
@@ -323,7 +328,7 @@ FB_POPULAR = {  # bench section id: popular devices that aren't in the inventory
     "consoles": ["PlayStation 5", "PlayStation Portal", "Xbox Series X", "Xbox Series S"],
     "mini-pcs": ["Framework Desktop", "Minisforum MS-S1 Max", "Minisforum MS-A2", "Beelink GTR9 Pro", "Beelink SER9",
                  "GMKtec EVO-X2", "ASUS ROG NUC", "Acer Revo Box AI", "Apple Mac mini"],
-    "gpus": ["RTX 5080", "RTX 5060", "Radeon RX 9070 XT", "Radeon RX 9070", "Radeon RX 9060 XT",
+    "gpus": ["RTX 5060", "Radeon RX 9070", "Radeon RX 9060 XT",
              "Arc B580", "Arc B570"],
     "egpus": ["OneXGPU 2", "OneXGPU Lite", "GPD G1", "AYANEO AG01", "AORUS RTX 5090 AI BOX"],
     "docks": ["Razer Core X V2", "Minisforum DEG1", "Steam Deck Dock"],
