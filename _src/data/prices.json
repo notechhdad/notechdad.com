@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17",
+  "checked": "2026-12-21",
   "note": "Graphics cards: US prices in US dollars. Memory and SSD: Akihabara shop prices in yen, tax included. Each percentage compares a part with its own earlier price, so exchange rates don't affect it.",
   "series": [
     {
@@ -156,7 +156,7 @@
           "month": "2026-12",
           "value": 899,
           "url": "https://bestvaluegpu.com/history/new-and-used-rtx-5070-price-history-and-specs/",
-          "to": "2026-12-16"
+          "to": "2026-12-20"
         }
       ]
     },
@@ -311,7 +311,7 @@
           "month": "2026-12",
           "value": 799,
           "url": "https://bestvaluegpu.com/history/new-and-used-rtx-5060-ti-16gb-price-history-and-specs/",
-          "to": "2026-12-16"
+          "to": "2026-12-20"
         }
       ]
     },
@@ -379,9 +379,9 @@
         },
         {
           "month": "2026-12",
-          "value": 1040,
+          "value": 1034,
           "url": "https://bestvaluegpu.com/history/new-and-used-rx-9070-xt-price-history-and-specs/",
-          "to": "2026-12-16"
+          "to": "2026-12-20"
         }
       ]
     },
@@ -452,7 +452,7 @@
           "month": "2026-12",
           "value": 7200,
           "url": "https://bestvaluegpu.com/history/new-and-used-rtx-5090-price-history-and-specs/",
-          "to": "2026-12-16"
+          "to": "2026-12-20"
         }
       ]
     }
